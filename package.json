@@ -1,0 +1,16 @@
+{
+  "name": "arappli",
+  "version": "1.0.0",
+  "description": "iPhone Safari で AR Quick Look を体験できる静的 Web ページです。",
+  "main": "index.js",
+  "scripts": {
+    "deploy": "wrangler pages deploy . --project-name=ar-quick-look-demo --branch=main",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "wrangler": "^4.59.3"
+  }
+}
